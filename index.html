@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>o chamado da aventura</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-passo0.png" alt="">
+            <p>Um jovem explorador herda um mapa misterioso do avô, revelando a localização do lendário Cristal de Aethel, uma pedra mágica capaz de conceder qualquer desejo. O cristal está escondido no Templo das Sombras, perdido na Floresta Sombria.</p>
+            <button class="btn-proximo" data-proximo="1">seguir pela estrada dos mercadores</button>
+            <button class="btn-proximo" data-proximo="2">Cortar caminho pela Floresta Sombria</button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>Chega à Taverna do Javali Dourado, onde o taverneiro oferece informações sobre o templo.</p>
+            <button class="btn-proximo" data-proximo="3">Pagar por informações extras e procurar um sábio com um amuleto protetor</button>
+            <button class="btn-proximo" data-proximo="4">Economizar moedas e desistir.</button>
+        </div>
+        <div class="passo" id="passo-2">
+            <p>Encontra um lobo espiritual ferido com olhos azuis brilhantes.</p>
+            <button class="btn-proximo" data-proximo="5">Ajudar o lobo, oferecendo poções de cura.</button>
+            <button class="btn-proximo" data-proximo="6">Ignorar o lobo e seguir pegadas misteriosas.</button>
+        </div>
+        <div class="passo" id="passo-3">
+            <p>Recebe o Amuleto da Luz Eterna e descobre duas entradas para o templo..</p>
+            <button class="btn-proximo" data-proximo="7"> seguir </button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <img src="img/cenario-passo4-voltar-casa.png" alt="imagem voltando para casa e desitindo da aventura">
+            <p>Você decide que a aventura é grande demais e volta para casa, mas sempre se pergunta o que teria
+                encontrado.</p>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>ao ajudar o lobo ele te leva a um lugar proximo do objetivo.</p>
+            <button class="btn-proximo" data-proximo="7"> continuar</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>Explorando você encontra uma caverna escondida, mas ela leva a um beco sem saída.</p>
+            <button class="btn-proximo" data-proximo="8">continuar explorando</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>la , a busca pelo cristal se intensifica. Você se depara com um rio bifurcado.</p>
+            <button class="btn-proximo" data-proximo="9">Seguir pelo rio à esquerda</button>
+            <button class="btn-proximo" data-proximo="10">Seguir pelo rio à direita</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>você finalmente encontra o mapa antigo que tem a localização do cristal</p>
+            <button class="btn-proximo" data-proximo="7">Seguir o mapa</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <p>O rio à esquerda leva você a uma cachoeira escondida com pistas da localização do cristal</p>
+            <button class="btn-proximo" data-proximo="11">procurar o cristal</button>
+        </div>
+
+        <div class="passo" id="passo-10">
+            <p>O rio à direita termina em uma área pantanosa. Apesar de belas vistas, não há sinais do cristal
+                aqui.</p>
+            <button class="btn-proximo" data-proximo="12">Retornar e tentar o outro rio</button>
+        </div>
+
+        <div class="passo" id="passo-11">
+            <img src="img/cenario-passo11-cidade-perdida.png" alt="encontrando o cristal">
+            <p>parabéns voçe achou o cristal</p>
+        </div>
+
+        <div class="passo" id="passo-12">
+            <p>Retornando e escolhendo o rio à esquerda, você finalmente encontra a cachoeira escondida e ve pista do cristal.</p>
+            <button class="btn-proximo" data-proximo="11">procurar Cristal</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
